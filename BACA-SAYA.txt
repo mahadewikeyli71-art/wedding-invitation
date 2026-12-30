@@ -1,0 +1,9 @@
+UNDANGAN DIGITAL REBECCA & ADAM
+
+Cara membuka: simpan semua file di satu folder, lalu klik dua kali index.html.
+
+1. Musik    : simpan file lagu Anda di folder yang sama dengan nama lagu-1.mp3, lagu-2.mp3, lagu-3.mp3.
+2. Nama tamu: tambahkan ?to=Nama+Tamu di akhir link, contoh index.html?to=Budi+Santoso
+3. RSVP     : ucapan hanya tersimpan di perangkat tamu. Agar terkirim ke Anda, isi nomor
+              WhatsApp pada CONFIG.whatsapp di script.js (tamu tetap perlu menekan Kirim di WhatsApp).
+4. Online   : unggah seluruh isi folder ke hosting statis (mis. Netlify atau GitHub Pages).
